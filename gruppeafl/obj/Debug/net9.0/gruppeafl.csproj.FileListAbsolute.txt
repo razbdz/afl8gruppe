@@ -1,0 +1,14 @@
+/Users/Razije/RiderProjects/week81/gruppeafl/bin/Debug/net9.0/gruppeafl
+/Users/Razije/RiderProjects/week81/gruppeafl/bin/Debug/net9.0/gruppeafl.deps.json
+/Users/Razije/RiderProjects/week81/gruppeafl/bin/Debug/net9.0/gruppeafl.runtimeconfig.json
+/Users/Razije/RiderProjects/week81/gruppeafl/bin/Debug/net9.0/gruppeafl.dll
+/Users/Razije/RiderProjects/week81/gruppeafl/bin/Debug/net9.0/gruppeafl.pdb
+/Users/Razije/RiderProjects/week81/gruppeafl/obj/Debug/net9.0/gruppeafl.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Razije/RiderProjects/week81/gruppeafl/obj/Debug/net9.0/gruppeafl.AssemblyInfoInputs.cache
+/Users/Razije/RiderProjects/week81/gruppeafl/obj/Debug/net9.0/gruppeafl.AssemblyInfo.cs
+/Users/Razije/RiderProjects/week81/gruppeafl/obj/Debug/net9.0/gruppeafl.csproj.CoreCompileInputs.cache
+/Users/Razije/RiderProjects/week81/gruppeafl/obj/Debug/net9.0/gruppeafl.dll
+/Users/Razije/RiderProjects/week81/gruppeafl/obj/Debug/net9.0/refint/gruppeafl.dll
+/Users/Razije/RiderProjects/week81/gruppeafl/obj/Debug/net9.0/gruppeafl.pdb
+/Users/Razije/RiderProjects/week81/gruppeafl/obj/Debug/net9.0/gruppeafl.genruntimeconfig.cache
+/Users/Razije/RiderProjects/week81/gruppeafl/obj/Debug/net9.0/ref/gruppeafl.dll
